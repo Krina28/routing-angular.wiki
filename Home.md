@@ -5,3 +5,11 @@ If we want to make whole application with lazy loading route, Do we need to crea
 
 2. How does angular work for lazy routing internally? 
 
+3. Services in Angular are singleton services. If a service is created using @Injectable({"providedIn" : "root"}), then it is considered as singleton. 
+Also, you need to add service in Main module - AppModule file as "providers" : [yourService]. 
+
+If we do both then does it mean we created multiple instance of service and we do not have singleton? 
+Only one way is required to create singleton service? either use providedIn syntax or add service in AppModule ?
+
+4. 
+
