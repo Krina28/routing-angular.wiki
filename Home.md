@@ -11,5 +11,6 @@ Also, you need to add service in Main module - AppModule file as "providers" : [
 If we do both then does it mean we created multiple instance of service and we do not have singleton? 
 Only one way is required to create singleton service? either use providedIn syntax or add service in AppModule ?
 
-4. 
+4. In react. we have getDerivedFromState lifecycle method which provides updated props in case of parent-child component relationship. 
+In Angular, we have @Input & @Output for managing parent-child, but how can we access updated values ? what are the ways provided by Angular team?  
 
