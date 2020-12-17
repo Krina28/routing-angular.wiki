@@ -14,3 +14,5 @@ Only one way is required to create singleton service? either use providedIn synt
 4. In react. we have getDerivedFromState lifecycle method which provides updated props in case of parent-child component relationship. 
 In Angular, we have @Input & @Output for managing parent-child, but how can we access updated values ? what are the ways provided by Angular team?  
 
+5. Is it advisable to use ViewEncapsulation modes in angular application? What it does and what are the impacts on production build? 
+Most browser don't support, only latest browsers support this. 
