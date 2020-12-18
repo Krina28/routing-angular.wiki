@@ -17,6 +17,8 @@ In Angular, we have @Input & @Output for managing parent-child, but how can we a
 5. Is it advisable to use ViewEncapsulation modes in angular application? What it does and what are the impacts on production build? 
 Most browser don't support, only latest browsers support this. 
 
+6. How RouteGuard works? Managing authentication and interceptor for services. 
+
 INFO - ngIf vs hidden
 If we use conditional base rendering with ngIf directive, the dom elements no longer gets rendered and removed from dom tree where as IF conditional rendering is done based on hidden attribute then each element stays on dom but doesn't get displayed on screen and you can see that in dom tree. 
 
