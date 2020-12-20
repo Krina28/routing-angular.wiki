@@ -21,5 +21,7 @@ Most browser don't support, only latest browsers support this.
 6. How RouteGuard works? Managing authentication and interceptor for services. 
 
 INFO - ngIf vs hidden
-If we use conditional base rendering with ngIf directive, the dom elements no longer gets rendered and removed from dom tree where as IF conditional rendering is done based on hidden attribute then each element stays on dom but doesn't get displayed on screen and you can see that in dom tree. 
+If we use conditional base rendering with ngIf directive, the Dom elements no longer gets rendered and removed from dom tree where as IF conditional rendering is done based on hidden attribute then each element stays on Dom but doesn't get displayed on screen and you can see that in dom tree. 
+
+Routing INFO - Parameterized URLs must come at the end and named URLs/routes must come at start. Routing algorithm picks in first come first serve manner. 
 
